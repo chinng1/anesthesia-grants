@@ -102,6 +102,9 @@ def check_url(url, timeout=20):
                 continue  # some servers reject HEAD; retry with GET
             if exc.code in BLOCKED_CODES:
                 return 'blocked', f'HTTP {exc.code}'
+            # Cloudflare answers bots with 503/520 even when the site works in a browser.
+            if exc.code in (503, 520) and 'cloudflare' in (exc.headers.get('Server') or '').lower():
+                return 'blocked', f'HTTP {exc.code} from Cloudflare bot protection'
             return 'broken', f'HTTP {exc.code}'
         except (urllib.error.URLError, TimeoutError, ConnectionError, ssl.SSLError, ValueError) as exc:
             reason = getattr(exc, 'reason', exc)
@@ -109,6 +112,10 @@ def check_url(url, timeout=20):
                 return 'blocked', 'certificate chain problem (usually opens fine in a browser)'
             if method == 'HEAD':
                 continue
+            # Some sites (snacc.org, afar.org) drop automated requests without replying
+            # but open fine in a browser.
+            if 'closed connection without response' in str(reason) or isinstance(reason, ConnectionResetError):
+                return 'blocked', 'server closed the connection on an automated request'
             return 'broken', str(reason)[:100]
     return 'broken', 'no response'
 

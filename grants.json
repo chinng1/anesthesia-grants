@@ -2,9 +2,9 @@
   "_meta": {
     "title": "Early Career Medical Research Grants Database",
     "description": "Grant opportunities for medical residents, fellows, postdocs, and early faculty. Broad coverage across specialties with emphasis on anesthesia.",
-    "version": "2.4.0",
-    "updated": "2026-11-19",
-    "notes": "Deadlines and amounts change annually — verify with each funder before applying. v2.0: removed non-US programs; added UCSF RAP grants. v2.1.0 (2026-05-26): added ABA/FAER REG, FAER TIG, PhRMA Faculty Starter, Doris Duke CSDA, Parker B. Francis. v2.2.0 (2026-05-26): renamed 'Graduate Medical Education' → 'Medical Education Research'; added ABMS REF Grant, SAEM ERTG, AAMC GEA National Grant. v2.3.0 (2026-11-13): monthly check fixes: 14 URLs updated (Lilly IIR, FAER RFG/MRTG, Merck MISP, Takeda, UCSF Catalyst, NIBIB, etc.); 12 passed deadlines updated to next cycle; 10 upcoming deadlines marked soon; removed 6 discontinued: epa-star-fellowship (EPA ended STAR fellowships in 2015); asf-postdoc (no longer in ASF current funding list); aahpm-research-grant (AAHPM no longer offers its own research grant); ge-healthcare-iir (no public investigator-initiated program page); nih-mosaic-k99 (NIGMS MOSAIC pages removed; program not current); nih-diversity-supplement (NIGMS page removed; PA-23-189 expired May 2026). v2.4.0 (2026-11-19): added Shock Society Faculty Research Award ($83K/1yr, early faculty, trauma/shock/sepsis).",
+    "version": "2.5.0",
+    "updated": "2026-12-02",
+    "notes": "Deadlines and amounts change annually — verify with each funder before applying. v2.0: removed non-US programs; added UCSF RAP grants. v2.1.0 (2026-05-26): added ABA/FAER REG, FAER TIG, PhRMA Faculty Starter, Doris Duke CSDA, Parker B. Francis. v2.2.0 (2026-05-26): renamed 'Graduate Medical Education' → 'Medical Education Research'; added ABMS REF Grant, SAEM ERTG, AAMC GEA National Grant. v2.3.0 (2026-11-13): monthly check fixes: 14 URLs updated (Lilly IIR, FAER RFG/MRTG, Merck MISP, Takeda, UCSF Catalyst, NIBIB, etc.); 12 passed deadlines updated to next cycle; 10 upcoming deadlines marked soon; removed 6 discontinued: epa-star-fellowship (EPA ended STAR fellowships in 2015); asf-postdoc (no longer in ASF current funding list); aahpm-research-grant (AAHPM no longer offers its own research grant); ge-healthcare-iir (no public investigator-initiated program page); nih-mosaic-k99 (NIGMS MOSAIC pages removed; program not current); nih-diversity-supplement (NIGMS page removed; PA-23-189 expired May 2026). v2.4.0 (2026-11-19): added Shock Society Faculty Research Award ($83K/1yr, early faculty, trauma/shock/sepsis). v2.5.0 (2026-12-02): December monthly check fixes: SCA 2027 grants now a single application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027; Cahalan renamed SCA Michael Cahalan Grant; rolled AHA CDA/postdoc, McKnight, RWJF HPF, NIH LRP to next-cycle wording; ABF 2027 cycle closed; Apple ISP moved to healthresearch.apple.com (rolling); NIH LRP and RWJF HPF URLs updated.",
     "schema_version": "1"
   },
   "schema": {
@@ -245,9 +245,9 @@
         "Cardiac Surgery"
       ],
       "eligibility": "Early-career cardiovascular anesthesiologist; limited or no prior independent funding",
-      "deadline": "LOI Nov 14; Full app Feb 9 (annual)",
-      "deadline_type": "soon",
-      "loi_required": "yes",
+      "deadline": "Not offered in SCA's 2027 grant cycle (only Cahalan, Wahr Starter, and In-Training are listed); check again next October",
+      "deadline_type": "unknown",
+      "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true
@@ -275,9 +275,9 @@
         "Cardiovascular Anesthesia"
       ],
       "eligibility": "Early-career cardiovascular anesthesiologist",
-      "deadline": "LOI Nov 14; Full app Feb 9 (annual)",
+      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
       "deadline_type": "soon",
-      "loi_required": "yes",
+      "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true
@@ -306,16 +306,16 @@
         "In-Training"
       ],
       "eligibility": "Residents and fellows actively in training programs",
-      "deadline": "LOI Nov 14; Full app Feb 9 (annual)",
+      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
       "deadline_type": "soon",
-      "loi_required": "yes",
+      "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true
     },
     {
       "id": "sca-cahalan-award",
-      "title": "Marianne & Michael Cahalan Endowed Research Award",
+      "title": "SCA Michael Cahalan Grant",
       "org": "Society of Cardiovascular Anesthesiologists",
       "org_abbrev": "SCA",
       "category": "Anesthesia",
@@ -337,9 +337,9 @@
         "Thoracic Anesthesia"
       ],
       "eligibility": "Cardiovascular anesthesiologist; strong preliminary data expected",
-      "deadline": "LOI Nov 14; Full app Feb 9 (annual)",
+      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
       "deadline_type": "soon",
-      "loi_required": "yes",
+      "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true
@@ -558,10 +558,10 @@
         "Any NIH Mission-Relevant Research"
       ],
       "eligibility": "Doctoral-level researcher; US citizen or PR; ≥50% research effort; substantial educational debt",
-      "deadline": "Nov 15 (annual)",
-      "deadline_type": "soon",
+      "deadline": "Applications open September 1, close mid-November (FY2027 cycle closed Nov 19)",
+      "deadline_type": "ok",
       "loi_required": "no",
-      "url": "https://www.lrp.nih.gov/",
+      "url": "https://grants.nih.gov/funding/funding-categories/lrp",
       "citizenship": "us-only",
       "specialty_restricted": false
     },
@@ -588,8 +588,8 @@
         "Brain Health"
       ],
       "eligibility": "MD/PhD/DO/DVM/DDS; within 6 years of first faculty appointment; no concurrent major awards",
-      "deadline": "Dec 1, 2026",
-      "deadline_type": "soon",
+      "deadline": "Early December annually (the 2027-award deadline was December 1; next RFP usually posted in spring)",
+      "deadline_type": "ok",
       "loi_required": "check",
       "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award",
       "citizenship": "open",
@@ -618,7 +618,7 @@
         "Brain Health"
       ],
       "eligibility": "PhD/MD/DO/DVM/PharmD or equivalent; postdoctoral appointment; cardiovascular/cerebrovascular focus",
-      "deadline": "Sep 4 (for Jan 1 start)",
+      "deadline": "Early August annually (the 2027-award deadline was August 5); awards start in January",
       "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/postdoctoral-fellowship",
@@ -807,7 +807,7 @@
         "Broad Neurology"
       ],
       "eligibility": "Within 5 years of completing residency or PhD; 7 years for 3-year awards",
-      "deadline": "Varies by disease-specific RFP (several 2027 calls closed Oct 8; epilepsy grant Jan 7, 2027)",
+      "deadline": "Applications open in early July each year; the 2027 cycle is closed",
       "deadline_type": "unknown",
       "loi_required": "check",
       "url": "https://www.americanbrainfoundation.org/ngrg/",
@@ -837,8 +837,8 @@
         "Brain Disease"
       ],
       "eligibility": "Assistant Professor at US non-profit institution; <4 years in that rank; nominated by department",
-      "deadline": "Dec 1 (reference letters); full app Jan (annual)",
-      "deadline_type": "soon",
+      "deadline": "Early November annually (2027 round: applications closed Nov 3, reference letters Nov 24); applications open in August",
+      "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://www.mcknight.org/programs/the-mcknight-endowment-fund-for-neuroscience/scholar-awards/",
       "citizenship": "check",
@@ -994,10 +994,10 @@
         "DC-Based"
       ],
       "eligibility": "Mid-career health professional (MD, PhD, or equivalent); strong leadership potential; health policy interest",
-      "deadline": "Dec 1 (annual)",
-      "deadline_type": "soon",
+      "deadline": "Early November annually (2027-28 class: preliminary applications closed Nov 3); call posted in summer",
+      "deadline_type": "ok",
       "loi_required": "no",
-      "url": "https://www.rwjf.org/en/grants.html",
+      "url": "https://www.rwjf.org/en/grants/active-funding-opportunities/2026/robert-wood-johnson-foundation-health-policy-fellows.html",
       "citizenship": "us-only",
       "specialty_restricted": false
     },
@@ -1890,7 +1890,7 @@
     },
     {
       "id": "apple-researchkit-support",
-      "title": "Apple ResearchKit / CareKit Investigator Support Program",
+      "title": "Apple Health Research Program (formerly ResearchKit / CareKit Investigator Support)",
       "org": "Apple",
       "org_abbrev": "Apple",
       "category": "Technology & AI",
@@ -1913,10 +1913,10 @@
         "Wearables"
       ],
       "eligibility": "Researchers conducting clinical utility or digital health studies using Apple platforms (ResearchKit/CareKit)",
-      "deadline": "Jan 5 / Apr 5 / Sep 5 (three cycles annually)",
-      "deadline_type": "ok",
+      "deadline": "Rolling — apply through Apple's health research site (the old three-cycle schedule is no longer posted)",
+      "deadline_type": "unknown",
       "loi_required": "no",
-      "url": "https://www.researchandcare.org/investigator-support-program/",
+      "url": "https://healthresearch.apple.com/",
       "citizenship": "open",
       "specialty_restricted": false
     },
