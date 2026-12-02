@@ -127,7 +127,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "faer-spa-mrtg",
@@ -158,7 +159,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/spa-faer-mrtg",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "faer-reg",
@@ -187,7 +189,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "iars-imra",
@@ -219,7 +222,8 @@
       "loi_required": "check",
       "url": "https://iars.org/current-grants/",
       "citizenship": "open",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "sca-iars-starter",
@@ -250,7 +254,8 @@
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "sca-wahr-starter",
@@ -280,7 +285,8 @@
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "sca-in-training",
@@ -311,7 +317,8 @@
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "sca-cahalan-award",
@@ -342,7 +349,8 @@
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "csa-resident-grant",
@@ -373,7 +381,8 @@
       "loi_required": "no",
       "url": "https://csahq.org/about/csa-foundation-for-education/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "nih-k08",
@@ -406,7 +415,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/funding-categories/research-training-and-career-development/individual-career",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-k23",
@@ -438,7 +448,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/funding-categories/research-training-and-career-development/individual-career",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-k01",
@@ -471,7 +482,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/funding-categories/research-training-and-career-development/individual-career",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-k99-r00",
@@ -501,7 +513,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/funding-categories/research-training-and-career-development/individual-career",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-f32",
@@ -531,7 +544,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/activity-codes/F32",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "nih-lrp",
@@ -563,7 +577,8 @@
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/funding-categories/lrp",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "aha-career-development",
@@ -593,7 +608,8 @@
       "loi_required": "check",
       "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "aha-postdoc-fellowship",
@@ -623,7 +639,8 @@
       "loi_required": "no",
       "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/postdoctoral-fellowship",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "acs-irg",
@@ -655,7 +672,8 @@
       "loi_required": "check",
       "url": "https://www.cancer.org/research/we-fund-cancer-research/apply-research-grant.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "conquer-cancer-yia",
@@ -685,7 +703,8 @@
       "loi_required": "check",
       "url": "https://www.conquer.org/cancer-research/grants-awards",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "conquer-cancer-cda",
@@ -714,7 +733,8 @@
       "loi_required": "check",
       "url": "https://www.conquer.org/cancer-research/grants-awards",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "alz-aarf",
@@ -748,7 +768,8 @@
       "loi_required": "check",
       "url": "https://www.alz.org/research/for_researchers/grants/types-of-grants/alzheimer_s_association_research_fellowship_-aarf",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "alz-aarfa",
@@ -780,7 +801,8 @@
       "loi_required": "check",
       "url": "https://www.alz.org/research/for_researchers/grants/types-of-grants/aarfa",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "abf-ngrg",
@@ -812,7 +834,8 @@
       "loi_required": "check",
       "url": "https://www.americanbrainfoundation.org/ngrg/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "mcknight-scholar",
@@ -842,7 +865,8 @@
       "loi_required": "no",
       "url": "https://www.mcknight.org/programs/the-mcknight-endowment-fund-for-neuroscience/scholar-awards/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "mod-basil-oconnor",
@@ -873,7 +897,8 @@
       "loi_required": "check",
       "url": "https://www.marchofdimes.org/our-work/research/grants-awards",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "bwf-cams",
@@ -904,7 +929,8 @@
       "loi_required": "check",
       "url": "https://www.bwfund.org/grants/biomedical-sciences/career-awards-for-medical-scientists/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "bwf-casi",
@@ -934,7 +960,8 @@
       "loi_required": "check",
       "url": "https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "hartwell-individual",
@@ -966,7 +993,8 @@
       "loi_required": "no",
       "url": "https://thehartwellfoundation.com/Individual_Biomedical_Research_Awards.shtml",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "rwjf-health-policy-fellows",
@@ -999,7 +1027,8 @@
       "loi_required": "no",
       "url": "https://www.rwjf.org/en/grants/active-funding-opportunities/2026/robert-wood-johnson-foundation-health-policy-fellows.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "ada-junior-faculty",
@@ -1029,7 +1058,8 @@
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ada-postdoc",
@@ -1059,7 +1089,8 @@
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants/current-funding-opportunities/postdoctoral-fellowships",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ada-pathway",
@@ -1090,7 +1121,8 @@
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants/current-funding-opportunities-pathway-stop-diabetes",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "lra-career-dev",
@@ -1120,7 +1152,8 @@
       "loi_required": "check",
       "url": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "lra-postdoc",
@@ -1150,7 +1183,8 @@
       "loi_required": "check",
       "url": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nmss-career-transition",
@@ -1182,7 +1216,8 @@
       "loi_required": "check",
       "url": "https://www.nationalmssociety.org/for-professionals/for-researchers/training-grants-and-fellowships",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nmss-weaver-scholar",
@@ -1213,7 +1248,8 @@
       "loi_required": "check",
       "url": "https://www.nationalmssociety.org/for-professionals/for-researchers/training-grants-and-fellowships",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-f33",
@@ -1245,7 +1281,8 @@
       "loi_required": "no",
       "url": "https://researchtraining.nih.gov/programs/fellowships/F33",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-k12-kl2",
@@ -1277,7 +1314,8 @@
       "loi_required": "check",
       "url": "https://grants.nih.gov/funding/activity-codes/k12",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nih-dp5",
@@ -1309,7 +1347,8 @@
       "loi_required": "check",
       "url": "https://commonfund.nih.gov/earlyindependence",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nia-gemsstar",
@@ -1342,7 +1381,8 @@
       "loi_required": "check",
       "url": "https://www.americangeriatrics.org/programs/geriatrics-specialists-initiative/gsi-advancing-research",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "faer-rfg",
@@ -1373,7 +1413,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/research-fellowship-grant",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "faer-mrtg",
@@ -1403,7 +1444,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/mentored-research-training-grant",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "faer-soap-mrtg",
@@ -1435,7 +1477,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/soap-faer-mrtg",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "apsf-iir",
@@ -1466,7 +1509,8 @@
       "loi_required": "yes",
       "url": "https://www.apsf.org/grants-and-awards/investigator-initiated-research-iir-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "apsf-trainee-qi",
@@ -1497,7 +1541,8 @@
       "loi_required": "no",
       "url": "https://www.apsf.org/grants-and-awards/quality-improvement-awards/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "sca-early-career-award",
@@ -1530,7 +1575,8 @@
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "spa-young-investigator",
@@ -1561,7 +1607,8 @@
       "loi_required": "check",
       "url": "https://pedsanesthesia.org/about/research-funding/young-investigator-research-grants/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "afar-glenn-postdoc",
@@ -1594,7 +1641,8 @@
       "loi_required": "check",
       "url": "https://www.afar.org/grants/glenn-postdoc",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "afar-beeson",
@@ -1627,7 +1675,8 @@
       "loi_required": "check",
       "url": "https://www.afar.org/grants/beeson",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "ash-scholar-award",
@@ -1659,7 +1708,8 @@
       "loi_required": "check",
       "url": "https://www.hematology.org/awards/career-enhancement-and-training/scholar-award/apply",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aacr-astrazeneca-cda",
@@ -1690,7 +1740,8 @@
       "loi_required": "yes",
       "url": "https://www.aacr.org/grants/aacr-astrazeneca-career-development-award-physician-scientists-jose-baselga/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "aacr-career-dev",
@@ -1724,7 +1775,8 @@
       "loi_required": "check",
       "url": "https://www.aacr.org/professionals/research-funding/funded-research/career-development-awards/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nsf-career",
@@ -1756,7 +1808,8 @@
       "loi_required": "no",
       "url": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nsf-smart-health",
@@ -1789,7 +1842,8 @@
       "loi_required": "no",
       "url": "https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "darpa-yfa",
@@ -1821,7 +1875,8 @@
       "loi_required": "check",
       "url": "https://www.darpa.mil/work-with-us/opportunities",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "arpa-h",
@@ -1855,7 +1910,8 @@
       "loi_required": "check",
       "url": "https://arpa-h.gov/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "google-research-scholar",
@@ -1886,7 +1942,8 @@
       "loi_required": "no",
       "url": "https://research.google/programs-and-events/research-scholar-program/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "apple-researchkit-support",
@@ -1918,7 +1975,8 @@
       "loi_required": "no",
       "url": "https://healthresearch.apple.com/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-12-02"
     },
     {
       "id": "openai-safety-fellowship",
@@ -1951,7 +2009,8 @@
       "loi_required": "no",
       "url": "https://openai.com/index/introducing-openai-safety-fellowship/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "czi-science",
@@ -1986,7 +2045,8 @@
       "loi_required": "check",
       "url": "https://chanzuckerberg.com/science/science-funding/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "hhmi-hanna-gray",
@@ -2017,7 +2077,8 @@
       "loi_required": "check",
       "url": "https://www.hhmi.org/programs/hanna-h-gray-fellows",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "simons-bridge-to-independence",
@@ -2049,7 +2110,8 @@
       "loi_required": "check",
       "url": "https://www.simonsfoundation.org/funding-opportunities/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "schmidt-science-fellows",
@@ -2081,7 +2143,8 @@
       "loi_required": "check",
       "url": "https://schmidtsciencefellows.org/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "schmidt-ai2050",
@@ -2113,7 +2176,8 @@
       "loi_required": "check",
       "url": "https://www.schmidtsciences.org/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "gates-grand-challenges",
@@ -2150,7 +2214,8 @@
       "loi_required": "no",
       "url": "https://gcgh.grandchallenges.org/grant-opportunities",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "thrasher-early-career",
@@ -2183,7 +2248,8 @@
       "loi_required": "yes",
       "url": "https://www.thrasherresearch.org/early-career-award",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "michelson-next-gen",
@@ -2217,7 +2283,8 @@
       "loi_required": "check",
       "url": "https://www.michelsonmedicalresearch.org/michelson-prizes-next-generation",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "pfizer-iglc",
@@ -2250,7 +2317,8 @@
       "loi_required": "check",
       "url": "https://www.pfizer.com/about/programs-policies/grants/independent-medical-education",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "merck-misp",
@@ -2282,7 +2350,8 @@
       "loi_required": "yes",
       "url": "https://www.misp-investigator-studies.com/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "bms-career-dev",
@@ -2316,7 +2385,8 @@
       "loi_required": "check",
       "url": "https://www.bms.com/researchers-and-partners/independent-research/competitive-research-grants.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aacr-bms-female-investigator",
@@ -2348,7 +2418,8 @@
       "loi_required": "check",
       "url": "https://www.aacr.org/professionals/research-funding/aacr-bms-midcareer-female-investigator-grant/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "astrazeneca-esr",
@@ -2382,7 +2453,8 @@
       "loi_required": "yes",
       "url": "https://www.astrazeneca.com/partnering/externally-sponsored-scientific-research.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aacr-jj-start",
@@ -2413,7 +2485,8 @@
       "loi_required": "check",
       "url": "https://www.aacr.org/professionals/research-funding/current-funding-opportunities/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "sanofi-idea-tech",
@@ -2446,7 +2519,8 @@
       "loi_required": "check",
       "url": "https://www.sanofi.com/en/our-science/scientific-collaboration/north-america/iawards",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "roche-iis",
@@ -2480,7 +2554,8 @@
       "loi_required": "yes",
       "url": "https://www.roche.com/innovation/clinical-trials/investigator-initiated-studies",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "lilly-iir",
@@ -2514,7 +2589,8 @@
       "loi_required": "yes",
       "url": "https://www.lillyinvestigatorresearch.com/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "abbvie-iis",
@@ -2549,7 +2625,8 @@
       "loi_required": "yes",
       "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "bi-lcrf-early-investigator",
@@ -2582,7 +2659,8 @@
       "loi_required": "check",
       "url": "https://www.lungcancerresearchfoundation.org/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "edwards-research-grants",
@@ -2616,7 +2694,8 @@
       "loi_required": "yes",
       "url": "https://res-grants.edwards.com/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "boston-scientific-isr",
@@ -2650,7 +2729,8 @@
       "loi_required": "yes",
       "url": "https://www.bostonscientific.com/en-US/investigator-sponsored-research.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "masimo-foundation",
@@ -2683,7 +2763,8 @@
       "loi_required": "yes",
       "url": "https://www.masimofoundation.com/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "philips-iir",
@@ -2717,7 +2798,8 @@
       "loi_required": "yes",
       "url": "https://www.usa.philips.com/healthcare/support/investigator-initiated-research",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "acs-cancer-clinician-scientist-dev",
@@ -2748,7 +2830,8 @@
       "loi_required": "check",
       "url": "https://www.cancer.org/research/we-fund-cancer-research/apply-research-grant.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "chest-young-investigator",
@@ -2781,7 +2864,8 @@
       "loi_required": "check",
       "url": "https://www.chestnet.org/membership-and-community/grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aasm-physician-scientist-grant",
@@ -2813,7 +2897,8 @@
       "loi_required": "check",
       "url": "https://foundation.aasm.org/physician-scientist-training-award/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aabb-early-career",
@@ -2845,7 +2930,8 @@
       "loi_required": "check",
       "url": "https://www.aabb.org/foundation/early-career-scientific-research-grants-program",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-catalyst-awards",
@@ -2882,7 +2968,8 @@
       "loi_required": "check",
       "url": "https://rap.ucsf.edu/catalyst-accelerator-awards-for-the-development-of-therapeutics-diagnostics-medical-devices-and-digital-computational-health",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "ucsf-rap-pilot-grants",
@@ -2916,7 +3003,8 @@
       "loi_required": "check",
       "url": "https://rap.ucsf.edu/grants",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-reac-grant",
@@ -2946,7 +3034,8 @@
       "loi_required": "check",
       "url": "https://medschool.ucsf.edu/research/investigator-resources/reac-grant",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-weill-clinician-scientist",
@@ -2977,7 +3066,8 @@
       "loi_required": "check",
       "url": "https://weill.ucsf.edu/clinician-scientist-awards",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-physician-scientist-scholar",
@@ -3007,7 +3097,8 @@
       "loi_required": "check",
       "url": "https://bchdean.ucsf.edu/physician-scientist-scholar-program",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-rap-independence-support",
@@ -3041,7 +3132,8 @@
       "loi_required": "check",
       "url": "https://rap.ucsf.edu/career-development",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-rap-pilot-early-career",
@@ -3075,7 +3167,8 @@
       "loi_required": "check",
       "url": "https://rap.ucsf.edu/grants",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ucsf-anesthesia-clinical-seed",
@@ -3108,7 +3201,8 @@
       "loi_required": "yes",
       "url": "https://anesthesia.ucsf.edu/research",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "nbme-stemmler",
@@ -3139,7 +3233,8 @@
       "loi_required": "check",
       "url": "https://www.nbme.org/contributions/assessment/stemmler-grants",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nbme-emerging-innovators",
@@ -3169,7 +3264,8 @@
       "loi_required": "check",
       "url": "https://www.nbme.org/news/applications-open-two-medical-education-assessment-grant-programs-2026-emerging-innovators-and",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "macy-catalyst-awards",
@@ -3200,7 +3296,8 @@
       "loi_required": "check",
       "url": "https://macyfoundation.org/grant-programs/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "macy-faculty-scholars",
@@ -3231,7 +3328,8 @@
       "loi_required": "check",
       "url": "https://macyfoundation.org/macy-scholars/apply",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "ssh-discovery-award",
@@ -3262,7 +3360,8 @@
       "loi_required": "check",
       "url": "https://ssih.org/ssh-discovery-award",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ahrq-k08",
@@ -3295,7 +3394,8 @@
       "loi_required": "no",
       "url": "https://www.ahrq.gov/funding/training-grants/individual.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nibib-trailblazer-r21",
@@ -3327,7 +3427,8 @@
       "loi_required": "no",
       "url": "https://www.nibib.nih.gov/funding/trailblazer-r21-awards",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "medtronic-erp",
@@ -3362,7 +3463,8 @@
       "loi_required": "yes",
       "url": "https://www.medtronic.com/en-us/healthcare-professionals/product-resources/external-research-program.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "abbott-cardiovascular-iss",
@@ -3395,7 +3497,8 @@
       "loi_required": "yes",
       "url": "https://www.cardiovascular.abbott/us/en/hcp/investigator-sponsored-studies.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "stryker-iis",
@@ -3428,7 +3531,8 @@
       "loi_required": "yes",
       "url": "https://www.stryker.com/us/en/sage/clinical-research-support.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "gilead-research-scholars",
@@ -3459,7 +3563,8 @@
       "loi_required": "check",
       "url": "https://researchscholars.gilead.com/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "takeda-iir",
@@ -3493,7 +3598,8 @@
       "loi_required": "yes",
       "url": "https://www.takeda.com/science/research-and-development/partnerships/iir/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "intuitive-foundation",
@@ -3526,7 +3632,8 @@
       "loi_required": "check",
       "url": "https://www.intuitive-foundation.org/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "sta-research-grants",
@@ -3560,7 +3667,8 @@
       "loi_required": "no",
       "url": "https://www.stahq.org/",
       "citizenship": "open",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "east-research-scholarship",
@@ -3592,7 +3700,8 @@
       "loi_required": "check",
       "url": "https://www.east.org/research/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aast-research-scholarship",
@@ -3625,7 +3734,8 @@
       "loi_required": "check",
       "url": "https://www.aast.org/professional-development/scholarships.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "aast-sprint-grant",
@@ -3656,7 +3766,8 @@
       "loi_required": "no",
       "url": "https://www.aast.org/professional-development/scholarships.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "shock-society-faculty-research-award",
@@ -3689,7 +3800,8 @@
       "loi_required": "no",
       "url": "https://www.shocksociety.org/faculty-research-award",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-19"
     },
     {
       "id": "smfm-foundation-research",
@@ -3721,7 +3833,8 @@
       "loi_required": "check",
       "url": "https://foundationforsmfm.org/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "preeclampsia-vision-grant",
@@ -3755,7 +3868,8 @@
       "loi_required": "no",
       "url": "https://www.preeclampsia.org/research-funding",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "preeclampsia-pappas-grant",
@@ -3788,7 +3902,8 @@
       "loi_required": "yes",
       "url": "https://www.preeclampsia.org/research-funding",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "chf-discovery-grant",
@@ -3822,7 +3937,8 @@
       "loi_required": "check",
       "url": "https://childrensheartfoundation.org/research/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "fogarty-d43",
@@ -3855,7 +3971,8 @@
       "loi_required": "check",
       "url": "https://www.fic.nih.gov/Programs/Pages/default.aspx",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aas-global-surgery-award",
@@ -3889,7 +4006,8 @@
       "loi_required": "no",
       "url": "https://www.aasurg.org/aas-aasf-trf-awards/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "asra-chronic-pain-grant",
@@ -3921,7 +4039,8 @@
       "loi_required": "no",
       "url": "https://www.asra.com/about-asra/research-grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "asra-esi-award",
@@ -3953,7 +4072,8 @@
       "loi_required": "no",
       "url": "https://www.asra.com/about-asra/research-grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "rita-allen-pain-scholars",
@@ -3984,7 +4104,8 @@
       "loi_required": "yes",
       "url": "https://www.usasp.org/rita-allen-award",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "iasp-collaborative-research",
@@ -4015,7 +4136,8 @@
       "loi_required": "no",
       "url": "https://www.iasp-pain.org/resources/grants-fellowships/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "iasp-bonica-fellowship",
@@ -4048,7 +4170,8 @@
       "loi_required": "no",
       "url": "https://www.iasp-pain.org/resources/grants-fellowships/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "srsf-career-development",
@@ -4080,7 +4203,8 @@
       "loi_required": "check",
       "url": "https://sleepresearchsociety.org/foundation/awards/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "sccm-weil-grant",
@@ -4112,7 +4236,8 @@
       "loi_required": "no",
       "url": "https://www.sccm.org/Research/Grants",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "socca-young-investigator",
@@ -4143,7 +4268,8 @@
       "loi_required": "no",
       "url": "https://www.socca.org/young-investigator-award",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ags-nidus-pilot",
@@ -4177,7 +4303,8 @@
       "loi_required": "no",
       "url": "https://deliriumnetwork.org/grants/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ads-borten-award",
@@ -4209,7 +4336,8 @@
       "loi_required": "no",
       "url": "https://americandeliriumsociety.org/awards",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "pcori-funding",
@@ -4242,7 +4370,8 @@
       "loi_required": "yes",
       "url": "https://www.pcori.org/funding-opportunities",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "snacc-research-grant",
@@ -4276,7 +4405,8 @@
       "loi_required": "no",
       "url": "https://snacc.org/about/awards/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ncs-research-fellowship",
@@ -4310,7 +4440,8 @@
       "loi_required": "check",
       "url": "https://www.neurocriticalcare.org/About-NCS/Partner-With-NCS/Research-Grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "rwjf-harold-amos",
@@ -4341,7 +4472,8 @@
       "loi_required": "yes",
       "url": "https://www.amfdp.org/for-applicants",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aamc-nickens-fellowship",
@@ -4371,7 +4503,8 @@
       "loi_required": "check",
       "url": "https://www.aamc.org/professional-development/awards/nickens-faculty-fellowship",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ford-foundation-postdoc",
@@ -4402,7 +4535,8 @@
       "loi_required": "no",
       "url": "https://sites.nationalacademies.org/pga/fordfellowships/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nma-research-grant",
@@ -4435,7 +4569,8 @@
       "loi_required": "no",
       "url": "https://www.nmanet.org/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "orwh-bircwh-k12",
@@ -4469,7 +4604,8 @@
       "loi_required": "check",
       "url": "https://orwh.od.nih.gov/career-development/bircwh",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nhma-research-grant",
@@ -4502,7 +4638,8 @@
       "loi_required": "no",
       "url": "https://www.nhmamd.org/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "niehs-k01-env",
@@ -4535,7 +4672,8 @@
       "loi_required": "no",
       "url": "https://www.niehs.nih.gov/careers/research/fellows/index.cfm",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "niehs-r21-env",
@@ -4568,7 +4706,8 @@
       "loi_required": "no",
       "url": "https://www.niehs.nih.gov/grants-and-contracts",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "hei-research-grant",
@@ -4601,7 +4740,8 @@
       "loi_required": "yes",
       "url": "https://www.healtheffects.org/research/funding",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "rwjf-climate-health",
@@ -4635,7 +4775,8 @@
       "loi_required": "yes",
       "url": "https://www.rwjf.org/en/grants/active-funding-opportunities.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "ats-env-health-award",
@@ -4668,7 +4809,8 @@
       "loi_required": "no",
       "url": "https://site.thoracic.org/research/the-ats-research-program/grants-and-eligibility",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "moore-foundation-env",
@@ -4700,7 +4842,8 @@
       "loi_required": "yes",
       "url": "https://www.moore.org/grants",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "afsp-research-grant",
@@ -4735,7 +4878,8 @@
       "loi_required": "no",
       "url": "https://afsp.org/research-grants/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ama-foundation-wellness",
@@ -4769,7 +4913,8 @@
       "loi_required": "no",
       "url": "https://amafoundation.org/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "acgme-research-grant",
@@ -4802,7 +4947,8 @@
       "loi_required": "check",
       "url": "https://www.acgme.org/residents-and-fellows/back-to-bedside/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nimh-career-award",
@@ -4837,7 +4983,8 @@
       "loi_required": "no",
       "url": "https://www.nimh.nih.gov/funding/training/career-development-programs-k-series",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ahrq-k12-hs",
@@ -4871,7 +5018,8 @@
       "loi_required": "check",
       "url": "https://www.ahrq.gov/funding/training-grants/institutional.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "ahrq-r21-hs",
@@ -4904,7 +5052,8 @@
       "loi_required": "no",
       "url": "https://www.ahrq.gov/funding/index.html",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "nimhd-research-grant",
@@ -4939,7 +5088,8 @@
       "loi_required": "no",
       "url": "https://www.nimhd.nih.gov/funding/",
       "citizenship": "open",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "nimhd-lrp-disparities",
@@ -4973,7 +5123,8 @@
       "loi_required": "no",
       "url": "https://www.nimhd.nih.gov/programs/extramural/loan-repayment.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "rwjf-investigator-health-policy",
@@ -5006,7 +5157,8 @@
       "loi_required": "yes",
       "url": "https://www.rwjf.org/en/grants/active-funding-opportunities.html",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "greenwall-bioethics",
@@ -5038,7 +5190,8 @@
       "loi_required": "yes",
       "url": "https://greenwall.org/faculty-scholars-program",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aha-disparities-grant",
@@ -5071,7 +5224,8 @@
       "loi_required": "no",
       "url": "https://professional.heart.org/en/research-programs/application-information/aha-health-equity-research-program",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "sgim-grant-disparities",
@@ -5104,7 +5258,8 @@
       "loi_required": "no",
       "url": "https://www.sgim.org/professional-career-development/grants-and-awards/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "aha-outcomes-research",
@@ -5138,7 +5293,8 @@
       "loi_required": "yes",
       "url": "https://professional.heart.org/en/research-programs",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "sccm-discovery-grant",
@@ -5170,7 +5326,8 @@
       "loi_required": "no",
       "url": "https://www.sccm.org/Research/Grants",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "faer-aba-reg",
@@ -5200,7 +5357,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/aba-faer-reg",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "faer-tig",
@@ -5230,7 +5388,8 @@
       "loi_required": "check",
       "url": "https://www.asahq.org/faer/grants/what-we-fund/transition-to-independence-grant",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "phrma-faculty-starter",
@@ -5262,7 +5421,8 @@
       "loi_required": "no",
       "url": "https://www.phrmafoundation.org/grants-fellowships/faculty-starter-grants/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "doris-duke-csda",
@@ -5292,7 +5452,8 @@
       "loi_required": "check",
       "url": "https://www.dorisduke.org/funding-areas/medical-research/clinical-scientist-development-award/",
       "citizenship": "us-only",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     },
     {
       "id": "parker-francis-fellowship",
@@ -5327,7 +5488,8 @@
       "loi_required": "check",
       "url": "https://francisfoundation.org/apply/",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "abms-ref-grant",
@@ -5359,7 +5521,8 @@
       "loi_required": "yes",
       "url": "https://www.abms.org/research-and-education-foundation/grants/",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": "2026-11-13"
     },
     {
       "id": "saem-ertg",
@@ -5391,7 +5554,8 @@
       "loi_required": "check",
       "url": "https://www.saem.org/about-saem/academies-interest-groups-affiliates2/saem-foundation/apply-for-a-grant/what-we-fund/education-fellowship-grant",
       "citizenship": "check",
-      "specialty_restricted": true
+      "specialty_restricted": true,
+      "last_verified": null
     },
     {
       "id": "aamc-gea-grant",
@@ -5423,7 +5587,8 @@
       "loi_required": "yes",
       "url": "https://www.aamc.org/learn-network/affinity-groups/group-educational-affairs/grants-medical-educators",
       "citizenship": "check",
-      "specialty_restricted": false
+      "specialty_restricted": false,
+      "last_verified": null
     }
   ]
 }

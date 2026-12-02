@@ -20,6 +20,9 @@ import urllib.request
 
 SOON_DAYS = 42          # CLAUDE.md: "soon" means under 6 weeks out
 STALE_DATA_DAYS = 120   # warn if _meta.updated is older than this
+UPCOMING_DAYS = 56      # list every grant with a date in the next 8 weeks for source verification
+OLDEST_LIST = 15        # how many least-recently-verified grants to list each run
+STALE_VERIFY_DAYS = 365 # grants not verified for this long are counted as overdue
 USER_AGENT = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
               '(KHTML, like Gecko) Chrome/130.0 Safari/537.36')
 BLOCKED_CODES = {401, 403, 429}  # many funder sites block bots but are fine
@@ -52,6 +55,22 @@ def next_occurrence(month, day, today):
     return None
 
 
+def next_date(grant, today):
+    """Soonest upcoming date mentioned in the deadline text, or None."""
+    dates = []
+    for month, day, year in mentioned_dates(grant.get('deadline', '')):
+        if year:
+            try:
+                when = date(year, month, day)
+            except ValueError:
+                continue
+        else:
+            when = next_occurrence(month, day, today)
+        if when and when >= today:
+            dates.append(when)
+    return min(dates) if dates else None
+
+
 def check_deadline(grant, today):
     """Return (problem, suggestion) tuples for one grant's deadline text."""
     text = grant.get('deadline', '')
@@ -66,7 +85,7 @@ def check_deadline(grant, today):
                 continue
             if when < today:
                 issues.append((f'mentions {when:%b %-d, %Y}, which has passed',
-                               'find the next cycle date'))
+                               "find the next cycle on the funder's page"))
             else:
                 upcoming.append(when)
         else:
@@ -76,15 +95,15 @@ def check_deadline(grant, today):
     if not issues:
         years = {int(y) for y in YEAR_RE.findall(text)}
         if years and max(years) < today.year:
-            issues.append((f'only mentions {max(years)}, a past year', 'update to the current cycle'))
+            issues.append((f'only mentions {max(years)}, a past year', "find the current cycle on the funder's page"))
     soonest = min(upcoming) if upcoming else None
     is_soon = soonest is not None and (soonest - today).days <= SOON_DAYS
     if is_soon and kind != 'soon':
         issues.append((f'next date {soonest:%b %-d} is {(soonest - today).days} day(s) away',
-                       'set deadline_type to "soon"'))
+                       "confirm the date on the funder's page, then set deadline_type to \"soon\""))
     if kind == 'soon' and not is_soon:
         issues.append(('marked "soon" but no date in the next 6 weeks',
-                       'set deadline_type to "ok" or "unknown"'))
+                       "check the funder's page: the deadline may have moved earlier, passed, or been extended"))
     return issues
 
 
@@ -127,6 +146,9 @@ def md_escape(text):
 def build_report(db, today, check_links, workers):
     grants = db['grants']
     lines = [f'# Grant database check — {today:%B %-d, %Y}', '',
+             '> Treat every row as "verify on the funder\'s page", not as an instruction to edit. '
+             'This check only compares grants.json against itself; it cannot see a funder moving, '
+             'extending, or dropping a deadline.', '',
              f'{len(grants)} grants, database v{db["_meta"].get("version", "?")}, '
              f'last updated {db["_meta"].get("updated", "?")}.', '']
 
@@ -151,6 +173,38 @@ def build_report(db, today, check_links, workers):
                          f'{md_escape(g["deadline"])} | {problem} | {fix} |')
     else:
         lines.append('None.')
+    lines.append('')
+
+    upcoming = sorted(((next_date(g, today), g) for g in grants), key=lambda x: (x[0] or date.max))
+    upcoming = [(d, g) for d, g in upcoming if d and (d - today).days <= UPCOMING_DAYS]
+    lines += [f'## Dates in the next 8 weeks ({len(upcoming)}): verify each on the funder\'s page', '']
+    if upcoming:
+        lines += ['| Date | Grant | Deadline text |', '|---|---|---|']
+        for d, g in upcoming:
+            n = (d - today).days
+            lines.append(f'| {d:%b %-d} ({n} day{"" if n == 1 else "s"}) | [{md_escape(g["title"])}]({g["url"]}) `{g["id"]}` | '
+                         f'{md_escape(g["deadline"])} |')
+    else:
+        lines.append('None.')
+    lines.append('')
+
+    def verified_age(g):
+        try:
+            return (today - date.fromisoformat(g.get('last_verified') or '')).days
+        except ValueError:
+            return None
+    ages = [(verified_age(g), g) for g in grants]
+    never = sum(1 for a, _ in ages if a is None)
+    overdue = sum(1 for a, _ in ages if a is not None and a > STALE_VERIFY_DAYS)
+    oldest = sorted(ages, key=lambda x: (x[0] is not None, -(x[0] or 0), x[1]['id']))[:OLDEST_LIST]
+    lines += [f'## Least recently verified ({len(oldest)} of {len(grants)}; {never} never recorded, '
+              f'{overdue} older than {STALE_VERIFY_DAYS} days)', '',
+              'Open each funder page, confirm amount, eligibility, and deadline, fix anything that changed, '
+              'and set `last_verified` to today.', '',
+              '| Grant | Last verified | Deadline text |', '|---|---|---|']
+    for age, g in oldest:
+        when = f'{g["last_verified"]} ({age} days)' if age is not None else 'not recorded'
+        lines.append(f'| [{md_escape(g["title"])}]({g["url"]}) `{g["id"]}` | {when} | {md_escape(g["deadline"])} |')
     lines.append('')
 
     unknown = sum(1 for g in grants if g.get('deadline_type') == 'unknown')
@@ -178,7 +232,8 @@ def build_report(db, today, check_links, workers):
             lines += ['', '</details>', '']
 
     lines += ['---', 'Generated by `check_grants.py`. It never changes grants.json: '
-              'fix entries by hand (or with Claude), commit, and push to update the site.']
+              'fix entries by hand (or with Claude), set `last_verified` on every grant you checked, '
+              'bump `_meta.version`/`updated`, commit, and push to update the site.']
     return '\n'.join(lines), len(deadline_rows), (len(broken) if check_links else 0)
 
 

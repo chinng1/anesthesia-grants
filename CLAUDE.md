@@ -44,9 +44,12 @@ Each grant object:
   "loi_required": "yes | no | check",
   "url": "https://...",
   "citizenship": "us-only | open | check",
-  "specialty_restricted": false
+  "specialty_restricted": false,
+  "last_verified": "YYYY-MM-DD or null"
 }
 ```
+
+`last_verified` is the date the entry was last checked against the funder's page (null = never recorded). Set it to today on every grant you check, even if nothing changed.
 
 Valid stage slugs: `resident`, `fellow`, `postdoc`, `early-faculty`, `mid-career`, `graduate`
 
@@ -127,7 +130,7 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 
 ## Monthly check
 
-`.github/workflows/monthly-check.yml` runs `check_grants.py` on the 1st of each month and opens a GitHub issue with the report: broken links (404s, dead domains), links that block bots (usually fine), deadlines that have passed, deadlines under 6 weeks that aren't marked `"soon"`, and `"soon"` entries that no longer are. It never edits `grants.json`; work through the issue, fix the entries, bump `_meta.version`/`updated`, push, and close the issue. Run it locally with `python3 check_grants.py` (add `--no-links` for a fast deadline-only pass). Run it on demand: `gh workflow run monthly-check.yml`.
+`.github/workflows/monthly-check.yml` runs `check_grants.py` on the 1st of each month, plus the 15th from September through December, and opens a GitHub issue with the report: deadline-text problems, every grant with a date in the next 8 weeks, the 15 least recently verified grants (never-recorded first), broken links, and links that block bots (usually fine). It never edits `grants.json`. **Treat every row as "verify on the funder's page", never as an instruction to apply:** the check only compares `grants.json` against itself and cannot see a funder moving a deadline (in Dec 2026 the SCA grants moved from Feb 9 to Dec 3 and the check's old suggestion would have hidden it). Work through the issue, fix entries, set `last_verified`, bump `_meta.version`/`updated`, push, and close the issue. Run it locally with `python3 check_grants.py` (add `--no-links` for a fast deadline-only pass). Run it on demand: `gh workflow run monthly-check.yml`.
 - **v2.3.0 (2026-11-13):** First monthly-check cleanup. Updated 14 moved URLs, rolled 12 passed deadlines to their next cycle, marked upcoming ones "soon". Removed 6 discontinued: EPA STAR fellowship, ASF postdoc fellowship, AAHPM research grant, GE HealthCare IIR, NIH MOSAIC K99/R00, NIH diversity supplements (NIGMS pages gone, PA-23-189 expired). Re-verify before restoring any of them.
 - **v2.4.0 (2026-11-19):** Added Shock Society Faculty Research Award (Trauma; $83K = $80K research + $3K meeting travel; early faculty only; Shock Society membership required). 2027 deadline not yet posted; the 2026 deadline was March 6.
 - **v2.5.0 (2026-12-02):** December check cleanup. SCA 2027 research grants are one application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027 (kept, marked unknown). Rolled AHA, McKnight, RWJF HPF, NIH LRP to next-cycle wording; Apple ISP now healthresearch.apple.com. snacc.org and afar.org drop bot requests but work in a browser; the checker now reports dropped connections as blocked.
