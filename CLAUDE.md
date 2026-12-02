@@ -8,7 +8,7 @@ A standalone single-file HTML grant-finder tool for anesthesia trainees and earl
 
 | File | Purpose |
 |---|---|
-| `grants.json` | Source-of-truth database (165 grants, 28 categories, v2.5.0) |
+| `grants.json` | Source-of-truth database (165 grants, 28 categories, v2.5.1) |
 | `grants tool 2.0.html` | Standalone tool with JSON embedded inline; current working file |
 
 ## HTML Layout
@@ -134,4 +134,5 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 - **v2.3.0 (2026-11-13):** First monthly-check cleanup. Updated 14 moved URLs, rolled 12 passed deadlines to their next cycle, marked upcoming ones "soon". Removed 6 discontinued: EPA STAR fellowship, ASF postdoc fellowship, AAHPM research grant, GE HealthCare IIR, NIH MOSAIC K99/R00, NIH diversity supplements (NIGMS pages gone, PA-23-189 expired). Re-verify before restoring any of them.
 - **v2.4.0 (2026-11-19):** Added Shock Society Faculty Research Award (Trauma; $83K = $80K research + $3K meeting travel; early faculty only; Shock Society membership required). 2027 deadline not yet posted; the 2026 deadline was March 6.
 - **v2.5.0 (2026-12-02):** December check cleanup. SCA 2027 research grants are one application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027 (kept, marked unknown). Rolled AHA, McKnight, RWJF HPF, NIH LRP to next-cycle wording; Apple ISP now healthresearch.apple.com. snacc.org and afar.org drop bot requests but work in a browser; the checker now reports dropped connections as blocked.
+- **v2.5.1 (2026-12-02):** Opened every bot-blocked link in a real browser. All load except: AHA Health Equity Research Grant (old page 404; no current call) and Masimo Foundation (site redirects to masimo.com) — both marked unknown; NIDUS shows a Cloudflare human check, so it could not be confirmed. A "blocked" link in the report has not been proven to work; spot-check them in a browser.
 - Write deadline text so the checker reads it correctly: only put real *due dates* as "Mon D[, YYYY]"; describe opening dates loosely ("opens in December") or the check will treat them as deadlines.

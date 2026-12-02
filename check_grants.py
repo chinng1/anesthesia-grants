@@ -121,8 +121,9 @@ def check_url(url, timeout=20):
                 continue  # some servers reject HEAD; retry with GET
             if exc.code in BLOCKED_CODES:
                 return 'blocked', f'HTTP {exc.code}'
-            # Cloudflare answers bots with 503/520 even when the site works in a browser.
-            if exc.code in (503, 520) and 'cloudflare' in (exc.headers.get('Server') or '').lower():
+            # Cloudflare answers bots with 520 even when the site works in a browser.
+            # (503 is not treated this way: it can mean the site really is down.)
+            if exc.code == 520 and 'cloudflare' in (exc.headers.get('Server') or '').lower():
                 return 'blocked', f'HTTP {exc.code} from Cloudflare bot protection'
             return 'broken', f'HTTP {exc.code}'
         except (urllib.error.URLError, TimeoutError, ConnectionError, ssl.SSLError, ValueError) as exc:
