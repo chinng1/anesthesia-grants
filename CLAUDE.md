@@ -136,3 +136,20 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 - **v2.5.0 (2026-12-02):** December check cleanup. SCA 2027 research grants are one application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027 (kept, marked unknown). Rolled AHA, McKnight, RWJF HPF, NIH LRP to next-cycle wording; Apple ISP now healthresearch.apple.com. snacc.org and afar.org drop bot requests but work in a browser; the checker now reports dropped connections as blocked.
 - **v2.5.1 (2026-12-02):** Opened every bot-blocked link in a real browser. All load except: AHA Health Equity Research Grant (old page 404; no current call) and Masimo Foundation (site redirects to masimo.com) — both marked unknown; NIDUS shows a Cloudflare human check, so it could not be confirmed. A "blocked" link in the report has not been proven to work; spot-check them in a browser.
 - Write deadline text so the checker reads it correctly: only put real *due dates* as "Mon D[, YYYY]"; describe opening dates loosely ("opens in December") or the check will treat them as deadlines.
+
+## How to work a check issue
+
+1. Ask Claude to "work through the latest grant check issue." Every row is a prompt to verify on the funder's page, not an edit to apply.
+2. Sites that block automated tools (AHA, AFAR, SNACC, ABF, pharma portals) usually open fine in a normal browser; check them there.
+3. Edit `grants.json`, set `last_verified` to today on every grant checked (even if unchanged), bump `_meta.version`/`updated`, re-embed (see above), run `python3 check_grants.py --no-links`, commit, push, close the issue.
+4. Write deadline text the checker can read: real due dates as "Mon D, YYYY"; opening dates and past-cycle dates described loosely, or the check treats them as deadlines.
+
+## Carry-over for the next checks (Dec 15, 2026 and Jan 1, 2027)
+
+- **Dec 15:** Rita Allen letters of support due Dec 16 (applications closed Dec 9). After Dec 16, roll `rita-allen-pain-scholars` to next-cycle wording ("Early December annually; applications open mid-October") and set deadline_type "ok".
+- **Upcoming dates to verify:** AHRQ R21 Jan 25 (NIH standard date); UCSF RAP spring 2027 cycle (entry still cites the Spring 2026 Jan 28 deadline — find the 2027 date at rap.ucsf.edu); ABMS REF LOI Jan 29, 2027; AAST Research Scholarships Feb 1, 2027.
+- **After Dec 3:** SCA Wahr Starter, In-Training, and Cahalan closed; roll them to "Early December annually (submissions open each October)" and set "ok". SCA/IARS Starter: check next October whether it returns.
+- **Pending decision:** `aha-disparities-grant` (old page 404, no current call) and `masimo-foundation` (site gone) are kept as "unknown" by the owner's choice; the AHA one is flagged each month because it mentions 2024. Remove if still nothing by spring 2027.
+- **Unverifiable by tools:** `ags-nidus-pilot` (deliriumnetwork.org shows a Cloudflare human check); confirm in a browser.
+- **Rotation:** 127 grants have no `last_verified`; the report lists 15 per run. Doing 15–20 per month covers everything in under a year.
+
