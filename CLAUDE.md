@@ -8,7 +8,7 @@ A standalone single-file HTML grant-finder tool for anesthesia trainees and earl
 
 | File | Purpose |
 |---|---|
-| `grants.json` | Source-of-truth database (165 grants, 28 categories, v2.5.1) |
+| `grants.json` | Source-of-truth database (165 grants, 28 categories, v2.5.2) |
 | `grants tool 2.0.html` | Standalone tool with JSON embedded inline; current working file |
 
 ## HTML Layout
@@ -118,6 +118,8 @@ Category filter and topic filter are auto-populated from JSON at runtime.
 - Several sites block automated fetches (403) but are valid — APSF, FAER/ASA, EAST, ATS, Wellcome. Treat 403 as "probably fine, verify manually."
 - NIH program announcement numbers (PA/PAR) rotate annually — use the canonical NIGMS/NIH institute pages rather than specific PA file URLs.
 - RWJF program pages sometimes 404 when grants close; fall back to `rwjf.org/en/grants/active-programs.html`.
+- AHRQ due dates live at `ahrq.gov/funding/process/dates/index.html` (ahrq.gov blocks the fetcher; open it in a browser). Its table lists R01, R03, R18, R13, K01/K08, F32 but no R21.
+- AAMC moved award pages under `aamc.org/about-us/aamc-awards/` (Nickens is there now).
 - Doris Duke: use `dorisduke.org` (not `ddcf.org` — that domain has an expired SSL cert as of 2026-05-26).
 
 ## Publishing (GitHub Pages)
@@ -135,6 +137,7 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 - **v2.4.0 (2026-11-19):** Added Shock Society Faculty Research Award (Trauma; $83K = $80K research + $3K meeting travel; early faculty only; Shock Society membership required). 2027 deadline not yet posted; the 2026 deadline was March 6.
 - **v2.5.0 (2026-12-02):** December check cleanup. SCA 2027 research grants are one application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027 (kept, marked unknown). Rolled AHA, McKnight, RWJF HPF, NIH LRP to next-cycle wording; Apple ISP now healthresearch.apple.com. snacc.org and afar.org drop bot requests but work in a browser; the checker now reports dropped connections as blocked.
 - **v2.5.1 (2026-12-02):** Opened every bot-blocked link in a real browser. All load except: AHA Health Equity Research Grant (old page 404; no current call) and Masimo Foundation (site redirects to masimo.com) — both marked unknown; NIDUS shows a Cloudflare human check, so it could not be confirmed. A "blocked" link in the report has not been proven to work; spot-check them in a browser.
+- **v2.5.2 (2026-12-17):** Mid-December check. SCA grants and Rita Allen rolled to next cycle. AHRQ R21 dates corrected: Jan 25 / May 25 / Sep 25 are AHRQ's R18 dates; entry now cites NIH standard R21 dates and says to confirm in the opportunity. AASM Physician Scientist (Jan 4, 2027) and AAST SPRINT (Jan 18, 2027; now a faculty-led multicenter study grant, not a trainee award) marked soon. AAMC Nickens: new URL, $25,000 (was listed as $5,000). AABB, ADA postdoc, ADA Pathway amounts updated. AAMC GEA grant (page 404; GEA group listed as inactive) and ACGME Back to Bedside (2026–2028 recipients named) marked unknown.
 - Write deadline text so the checker reads it correctly: only put real *due dates* as "Mon D[, YYYY]"; describe opening dates loosely ("opens in December") or the check will treat them as deadlines.
 
 ## How to work a check issue
@@ -144,12 +147,16 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 3. Edit `grants.json`, set `last_verified` to today on every grant checked (even if unchanged), bump `_meta.version`/`updated`, re-embed (see above), run `python3 check_grants.py --no-links`, commit, push, close the issue.
 4. Write deadline text the checker can read: real due dates as "Mon D, YYYY"; opening dates and past-cycle dates described loosely, or the check treats them as deadlines.
 
-## Carry-over for the next checks (Dec 15, 2026 and Jan 1, 2027)
+## Carry-over for the next checks (Jan 1 and Feb 1, 2027)
 
-- **Dec 15:** Rita Allen letters of support due Dec 16 (applications closed Dec 9). After Dec 16, roll `rita-allen-pain-scholars` to next-cycle wording ("Early December annually; applications open mid-October") and set deadline_type "ok".
-- **Upcoming dates to verify:** AHRQ R21 Jan 25 (NIH standard date); UCSF RAP spring 2027 cycle (entry still cites the Spring 2026 Jan 28 deadline — find the 2027 date at rap.ucsf.edu); ABMS REF LOI Jan 29, 2027; AAST Research Scholarships Feb 1, 2027.
-- **After Dec 3:** SCA Wahr Starter, In-Training, and Cahalan closed; roll them to "Early December annually (submissions open each October)" and set "ok". SCA/IARS Starter: check next October whether it returns.
-- **Pending decision:** `aha-disparities-grant` (old page 404, no current call) and `masimo-foundation` (site gone) are kept as "unknown" by the owner's choice; the AHA one is flagged each month because it mentions 2024. Remove if still nothing by spring 2027.
+- **Jan 1:** AASM Physician Scientist due Jan 4; AAST SPRINT Jan 18; ABMS REF LOI Jan 29; AAST Research Scholarships Feb 1. Confirm each and mark "soon" inside 6 weeks.
+- **Feb 1:** UCSF RAP spring 2027 call opens early February, deadline Mar 1, 2:00 PM PT; mark "soon".
+- **AHRQ R21:** confirm whether AHRQ has a current R21 funding opportunity (search grants.gov / NIH Guide for AHRQ R21). If not, mark unknown or remove.
+- **ACS CSDG and ACS IRG:** the ACS page is long and only a summary was read (CSDG shows June 1 / Dec 1 cycles; IRG due June 1 each year; IRG up to $120K/yr new). Open in a browser and update amounts and deadlines.
+- **ADA:** the Junior Faculty Development Award is not on ADA's current pages; remove if still absent in spring 2027. Postdoc and Pathway calls usually launch in early February.
+- **AbbVie IIS:** abbvie.com refuses automated requests; check in a browser.
+- **Doris Duke CSDA:** the old URL now lands on a general Medical Research page with no CSDA mention; find the current page or mark the program discontinued.
+- **Pending decision:** `aha-disparities-grant` (old page 404, no current call) and `masimo-foundation` (site gone) are kept as "unknown" by the owner's choice; `aamc-gea-grant` (page 404, GEA listed as inactive) was marked unknown on Dec 17 and awaits the owner's decision; the AHA one is flagged each month because it mentions 2024. Remove if still nothing by spring 2027.
 - **Unverifiable by tools:** `ags-nidus-pilot` (deliriumnetwork.org shows a Cloudflare human check); confirm in a browser.
-- **Rotation:** 127 grants have no `last_verified`; the report lists 15 per run. Doing 15–20 per month covers everything in under a year.
+- **Rotation:** 111 grants have no `last_verified`; the report lists 15 per run. Doing 15–20 per month covers everything in under a year.
 

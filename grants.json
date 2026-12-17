@@ -2,9 +2,9 @@
   "_meta": {
     "title": "Early Career Medical Research Grants Database",
     "description": "Grant opportunities for medical residents, fellows, postdocs, and early faculty. Broad coverage across specialties with emphasis on anesthesia.",
-    "version": "2.5.1",
-    "updated": "2026-12-02",
-    "notes": "Deadlines and amounts change annually — verify with each funder before applying. v2.0: removed non-US programs; added UCSF RAP grants. v2.1.0 (2026-05-26): added ABA/FAER REG, FAER TIG, PhRMA Faculty Starter, Doris Duke CSDA, Parker B. Francis. v2.2.0 (2026-05-26): renamed 'Graduate Medical Education' → 'Medical Education Research'; added ABMS REF Grant, SAEM ERTG, AAMC GEA National Grant. v2.3.0 (2026-11-13): monthly check fixes: 14 URLs updated (Lilly IIR, FAER RFG/MRTG, Merck MISP, Takeda, UCSF Catalyst, NIBIB, etc.); 12 passed deadlines updated to next cycle; 10 upcoming deadlines marked soon; removed 6 discontinued: epa-star-fellowship (EPA ended STAR fellowships in 2015); asf-postdoc (no longer in ASF current funding list); aahpm-research-grant (AAHPM no longer offers its own research grant); ge-healthcare-iir (no public investigator-initiated program page); nih-mosaic-k99 (NIGMS MOSAIC pages removed; program not current); nih-diversity-supplement (NIGMS page removed; PA-23-189 expired May 2026). v2.4.0 (2026-11-19): added Shock Society Faculty Research Award ($83K/1yr, early faculty, trauma/shock/sepsis). v2.5.0 (2026-12-02): December monthly check fixes: SCA 2027 grants now a single application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027; Cahalan renamed SCA Michael Cahalan Grant; rolled AHA CDA/postdoc, McKnight, RWJF HPF, NIH LRP to next-cycle wording; ABF 2027 cycle closed; Apple ISP moved to healthresearch.apple.com (rolling); NIH LRP and RWJF HPF URLs updated. v2.5.1 (2026-12-02): link audit in a real browser. NIMHD and Rita Allen URLs updated; AHA Health Equity Research Grant (old page 404, no current call) and Masimo Foundation (site redirects to masimo.com) marked unknown pending removal decision.",
+    "version": "2.5.2",
+    "updated": "2026-12-17",
+    "notes": "Deadlines and amounts change annually — verify with each funder before applying. v2.0: removed non-US programs; added UCSF RAP grants. v2.1.0 (2026-05-26): added ABA/FAER REG, FAER TIG, PhRMA Faculty Starter, Doris Duke CSDA, Parker B. Francis. v2.2.0 (2026-05-26): renamed 'Graduate Medical Education' → 'Medical Education Research'; added ABMS REF Grant, SAEM ERTG, AAMC GEA National Grant. v2.3.0 (2026-11-13): monthly check fixes: 14 URLs updated (Lilly IIR, FAER RFG/MRTG, Merck MISP, Takeda, UCSF Catalyst, NIBIB, etc.); 12 passed deadlines updated to next cycle; 10 upcoming deadlines marked soon; removed 6 discontinued: epa-star-fellowship (EPA ended STAR fellowships in 2015); asf-postdoc (no longer in ASF current funding list); aahpm-research-grant (AAHPM no longer offers its own research grant); ge-healthcare-iir (no public investigator-initiated program page); nih-mosaic-k99 (NIGMS MOSAIC pages removed; program not current); nih-diversity-supplement (NIGMS page removed; PA-23-189 expired May 2026). v2.4.0 (2026-11-19): added Shock Society Faculty Research Award ($83K/1yr, early faculty, trauma/shock/sepsis). v2.5.0 (2026-12-02): December monthly check fixes: SCA 2027 grants now a single application due Dec 3, 2026 (no LOI); SCA/IARS Starter not offered in 2027; Cahalan renamed SCA Michael Cahalan Grant; rolled AHA CDA/postdoc, McKnight, RWJF HPF, NIH LRP to next-cycle wording; ABF 2027 cycle closed; Apple ISP moved to healthresearch.apple.com (rolling); NIH LRP and RWJF HPF URLs updated. v2.5.1 (2026-12-02): link audit in a real browser. NIMHD and Rita Allen URLs updated; AHA Health Equity Research Grant (old page 404, no current call) and Masimo Foundation (site redirects to masimo.com) marked unknown pending removal decision. v2.5.2 (2026-12-17): mid-December check. SCA grants and Rita Allen rolled to next cycle; AHRQ R21 dates corrected (Jan 25/May 25/Sep 25 are AHRQ R18 dates); AASM Physician Scientist (Jan 4, 2027) and AAST SPRINT (Jan 18, 2027, now faculty-led multicenter studies) marked soon; UCSF RAP spring 2027 deadline Mar 1; AAMC Nickens moved to a new URL and corrected to a $25,000 grant; AABB, ADA postdoc and ADA Pathway amounts updated; AAMC GEA grant (page 404, group inactive) and ACGME Back to Bedside marked unknown.",
     "schema_version": "1"
   },
   "schema": {
@@ -280,13 +280,13 @@
         "Cardiovascular Anesthesia"
       ],
       "eligibility": "Early-career cardiovascular anesthesiologist",
-      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
-      "deadline_type": "soon",
+      "deadline": "Early December annually (single application, no LOI; submissions open each October; the 2027 cycle has closed)",
+      "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "sca-in-training",
@@ -312,13 +312,13 @@
         "In-Training"
       ],
       "eligibility": "Residents and fellows actively in training programs",
-      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
-      "deadline_type": "soon",
+      "deadline": "Early December annually (single application, no LOI; submissions open each October; the 2027 cycle has closed)",
+      "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "sca-cahalan-award",
@@ -344,13 +344,13 @@
         "Thoracic Anesthesia"
       ],
       "eligibility": "Cardiovascular anesthesiologist; strong preliminary data expected",
-      "deadline": "Dec 3, 2026 (single application, no LOI; submissions open each October)",
-      "deadline_type": "soon",
+      "deadline": "Early December annually (single application, no LOI; submissions open each October; the 2027 cycle has closed)",
+      "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://scahq.org/fellowships-and-career-development/funding-opportunities/sca-research-grants/",
       "citizenship": "check",
       "specialty_restricted": true,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "csa-resident-grant",
@@ -540,12 +540,12 @@
       ],
       "eligibility": "Doctoral degree holder; US citizen or permanent resident; in an eligible postdoctoral position",
       "deadline": "Apr 8 / Aug 8 / Dec 8 (varies by Institute)",
-      "deadline_type": "soon",
+      "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://grants.nih.gov/funding/activity-codes/F32",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "nih-lrp",
@@ -1053,13 +1053,13 @@
         "Metabolism"
       ],
       "eligibility": "Early-career investigator; faculty appointment; diabetes or diabetes complications research",
-      "deadline": "Contact ADA for current cycle",
+      "deadline": "Not listed on ADA's current funding pages (Dec 2026); confirm with ADA before applying",
       "deadline_type": "unknown",
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "ada-postdoc",
@@ -1068,9 +1068,9 @@
       "org_abbrev": "ADA",
       "category": "Diabetes",
       "amount_min": 55000,
-      "amount_max": 75000,
-      "amount_label": "Competitive salary support",
-      "duration": "1–3 years",
+      "amount_max": 294084,
+      "amount_label": "Up to $100,588/yr (max $294,084 over 3 years; no indirect costs)",
+      "duration": "Up to 3 years",
       "stages": [
         "postdoc"
       ],
@@ -1084,24 +1084,24 @@
         "Translational"
       ],
       "eligibility": "Postdoctoral researcher in diabetes-related research",
-      "deadline": "Contact ADA for current cycle",
+      "deadline": "Annual cycle; the 2026 call ran February through April 2026 (next call expected early 2027)",
       "deadline_type": "unknown",
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants/current-funding-opportunities/postdoctoral-fellowships",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "ada-pathway",
-      "title": "ADA Pathway to Stop Diabetes – Visionary Award",
+      "title": "ADA Pathway to Stop Diabetes (Initiator and Accelerator Awards)",
       "org": "American Diabetes Association",
       "org_abbrev": "ADA",
       "category": "Diabetes",
-      "amount_min": 1000000,
-      "amount_max": 1750000,
-      "amount_label": "Up to $1.75M over 7 years",
-      "duration": "7 years",
+      "amount_min": 1625000,
+      "amount_max": 1625000,
+      "amount_label": "Up to $1,625,000 total (Initiator: postdoc to faculty, up to 7 yrs; Accelerator: early faculty, up to 5 yrs)",
+      "duration": "5–7 years",
       "stages": [
         "postdoc",
         "early-faculty"
@@ -1116,13 +1116,13 @@
         "Transformative Research"
       ],
       "eligibility": "Innovative scientist/physician proposing transformative diabetes research; highly competitive; nomination process",
-      "deadline": "Contact ADA (annual)",
+      "deadline": "Annual institutional nomination; the 2026 call closed in May 2026 (next call expected early 2027)",
       "deadline_type": "unknown",
       "loi_required": "check",
       "url": "https://professional.diabetes.org/research-grants/current-funding-opportunities-pathway-stop-diabetes",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "lra-career-dev",
@@ -1776,7 +1776,7 @@
       "url": "https://www.aacr.org/professionals/research-funding/funded-research/career-development-awards/",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "nsf-career",
@@ -2419,7 +2419,7 @@
       "url": "https://www.aacr.org/professionals/research-funding/aacr-bms-midcareer-female-investigator-grant/",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "astrazeneca-esr",
@@ -2892,13 +2892,13 @@
         "Physician-Scientist"
       ],
       "eligibility": "Early-career physician-scientists; sleep and circadian science research; mentorship and protected research time required; publication expectation",
-      "deadline": "Annual cycle (verify at foundation.aasm.org)",
-      "deadline_type": "unknown",
+      "deadline": "Jan 4, 2027, 11:59 PM ET (selection notification by May 14, 2027)",
+      "deadline_type": "soon",
       "loi_required": "check",
       "url": "https://foundation.aasm.org/physician-scientist-training-award/",
       "citizenship": "check",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "aabb-early-career",
@@ -2907,9 +2907,9 @@
       "org_abbrev": "AABB",
       "category": "Hematology",
       "amount_min": null,
-      "amount_max": null,
-      "amount_label": "Varies (early career support toward independence)",
-      "duration": "Varies",
+      "amount_max": 100000,
+      "amount_label": "Up to $100,000",
+      "duration": "1–2 years (starting in July)",
       "stages": [
         "fellow",
         "early-faculty"
@@ -2925,13 +2925,13 @@
         "Early Career"
       ],
       "eligibility": "Within 10 years of terminal degree or residency; not yet received a substantial independent research grant; transfusion medicine or blood banking research",
-      "deadline": "Annual AABB cycle (verify at aabb.org)",
-      "deadline_type": "unknown",
+      "deadline": "Dec 1 annually, 11:59 PM ET (applications open July 1; the 2027 cycle has closed)",
+      "deadline_type": "ok",
       "loi_required": "check",
       "url": "https://www.aabb.org/foundation/early-career-scientific-research-grants-program",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "ucsf-catalyst-awards",
@@ -2998,13 +2998,13 @@
         "Multiple Mechanisms"
       ],
       "eligibility": "UCSF applicants; residents and fellows eligible for select mechanisms (Early Career Pilot, Hardship, Re-entry); most require faculty PI",
-      "deadline": "Spring/Fall cycles (Spring 2026 deadline Jan 28 — verify current call at rap.ucsf.edu)",
+      "deadline": "Spring 2027 cycle: deadline Mar 1, 2027, 2:00 PM PT (call opens early February; two cycles per year)",
       "deadline_type": "ok",
       "loi_required": "check",
       "url": "https://rap.ucsf.edu/grants",
       "citizenship": "check",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "ucsf-reac-grant",
@@ -3498,7 +3498,7 @@
       "url": "https://www.cardiovascular.abbott/us/en/hcp/investigator-sponsored-studies.html",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "stryker-iis",
@@ -3729,17 +3729,17 @@
         "Critical Care"
       ],
       "eligibility": "Active training or within 5–7 years of fellowship/residency. AAST membership required.",
-      "deadline": "Feb 1, 2027 (applications open now)",
+      "deadline": "Feb 1, 2027 (applications open now; interviews April 2027)",
       "deadline_type": "ok",
       "loi_required": "check",
       "url": "https://www.aast.org/professional-development/scholarships.html",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "aast-sprint-grant",
-      "title": "AAST SPRINT Mentored Research Scholarship",
+      "title": "AAST SPRINT Grant",
       "org": "American Association for the Surgery of Trauma",
       "org_abbrev": "AAST",
       "category": "Trauma",
@@ -3748,10 +3748,9 @@
       "amount_label": "$30,000",
       "duration": "1 year",
       "stages": [
-        "resident",
-        "fellow"
+        "early-faculty"
       ],
-      "stage_notes": "Designed for trainees early in research careers; mentored award.",
+      "stage_notes": "For multicenter studies led by AAST faculty members; not a trainee award. Findings must be submitted as an abstract to AAST in February 2029.",
       "topics": [
         "trauma"
       ],
@@ -3760,14 +3759,14 @@
         "Injury Research",
         "Mentored Award"
       ],
-      "eligibility": "Residents and fellows in surgery, critical care, anesthesia, or emergency medicine. AAST member.",
-      "deadline": "January annually (verify current year)",
-      "deadline_type": "ok",
+      "eligibility": "PI must be an AAST Fellow or Attending Associate member in good standing; multicenter trauma or emergency general surgery studies in the US and/or Canada, preferably quasi-experimental designs; funds cannot pay PI salary.",
+      "deadline": "Jan 18, 2027 (applications open now; awardees announced late February 2027)",
+      "deadline_type": "soon",
       "loi_required": "no",
-      "url": "https://www.aast.org/professional-development/scholarships.html",
+      "url": "https://www.aast.org/professional-development/scholarships/aast-sprint-grant.html",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "shock-society-faculty-research-award",
@@ -4099,13 +4098,13 @@
         "Early Career Award"
       ],
       "eligibility": "Early-career faculty who have recently established independent positions; broad pain research.",
-      "deadline": "Dec 9, 2026, 11:59 PM ET (2027 award; letters of support due Dec 16)",
-      "deadline_type": "soon",
+      "deadline": "Early December annually (applications open mid-October; the 2027 award cycle has closed)",
+      "deadline_type": "ok",
       "loi_required": "yes",
       "url": "https://www.usasp.org/rita-allen-award-in-pain",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "iasp-collaborative-research",
@@ -4481,14 +4480,14 @@
       "org": "Association of American Medical Colleges",
       "org_abbrev": "AAMC",
       "category": "Diversity & Inclusion",
-      "amount_min": 5000,
-      "amount_max": 5000,
-      "amount_label": "$5,000 + recognition",
-      "duration": "Recognition award",
+      "amount_min": 25000,
+      "amount_max": 25000,
+      "amount_label": "$25,000",
+      "duration": "Project grant; final report due two years after award",
       "stages": [
         "early-faculty"
       ],
-      "stage_notes": "Primarily a recognition award with modest funding; prestigious for career documentation.",
+      "stage_notes": "$25,000 project grant for an assistant professor showing leadership in addressing inequities in medical education and health care.",
       "topics": [
         "diversity"
       ],
@@ -4497,14 +4496,14 @@
         "Health Equity",
         "Diversity Award"
       ],
-      "eligibility": "URM faculty in US medical schools who demonstrate leadership in addressing educational inequities. Nominated by deans.",
-      "deadline": "April annually",
+      "eligibility": "Full-time assistant professor at an LCME-accredited US medical school, first assistant professor appointment beginning July 1, 2023 or later; US citizen or permanent resident; one nominee per school; project focused on underserved populations in the US.",
+      "deadline": "Early April annually (dean nomination; the 2026 nomination deadline has passed)",
       "deadline_type": "ok",
       "loi_required": "check",
-      "url": "https://www.aamc.org/professional-development/awards/nickens-faculty-fellowship",
+      "url": "https://www.aamc.org/about-us/aamc-awards/nickens-faculty-fellowship",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "ford-foundation-postdoc",
@@ -4942,13 +4941,13 @@
         "Trainee-Led"
       ],
       "eligibility": "Resident and fellow teams proposing innovative projects to strengthen the physician-patient relationship. Trainee-led; faculty mentor required.",
-      "deadline": "Annual cycle; check ACGME website for current RFP dates",
-      "deadline_type": "ok",
+      "deadline": "No open call: ACGME has named its 2026–2028 Back to Bedside recipients; check ACGME for the next round",
+      "deadline_type": "unknown",
       "loi_required": "check",
       "url": "https://www.acgme.org/residents-and-fellows/back-to-bedside/",
       "citizenship": "us-only",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     },
     {
       "id": "nimh-career-award",
@@ -5047,13 +5046,13 @@
         "Outcomes Research"
       ],
       "eligibility": "Independent researchers; US citizens/permanent residents or visa holders. Research must address healthcare delivery, quality, or outcomes.",
-      "deadline": "Jan 25, May 25, Sep 25 annually",
+      "deadline": "Feb 16, Jun 16, Oct 16 (NIH standard R21 dates; AHRQ's own due-date table lists no R21, and the dates this entry used before belong to AHRQ's R18, so confirm in the funding opportunity)",
       "deadline_type": "ok",
       "loi_required": "no",
       "url": "https://www.ahrq.gov/funding/index.html",
       "citizenship": "open",
       "specialty_restricted": false,
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "nimhd-research-grant",
@@ -5516,13 +5515,13 @@
         "Quality of Care"
       ],
       "eligibility": "PI must be at a US institution; cannot be affiliated with ABMS or any ABMS Member Board. Open to health systems, universities, or organizations whose mission aligns with ABMS. 4 awards per cycle.",
-      "deadline": "Opens mid-November 2026; LOI Jan 29, 2027; full proposal May 3, 2027",
+      "deadline": "LOI Jan 29, 2027, 11:59 PM ET; full proposal May 3, 2027 (applications open now)",
       "deadline_type": "ok",
       "loi_required": "yes",
       "url": "https://www.abms.org/research-and-education-foundation/grants/",
       "citizenship": "check",
       "specialty_restricted": false,
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "saem-ertg",
@@ -5582,13 +5581,13 @@
         "Competency-Based Education"
       ],
       "eligibility": "Medical educators at AAMC-member institutions; research addressing medical education problems (professional identity, learner well-being, faculty development, competency-based education, IPE). Regional GEA chapters offer parallel grants up to $15,000.",
-      "deadline": "Fall pre-proposal, spring full proposal (verify aamc.org/gea for current cycle)",
+      "deadline": "No current call found: the GEA grants page now returns 404 and AAMC lists the GEA group as no longer active (contact gea@aamc.org)",
       "deadline_type": "unknown",
       "loi_required": "yes",
       "url": "https://www.aamc.org/learn-network/affinity-groups/group-educational-affairs/grants-medical-educators",
       "citizenship": "check",
       "specialty_restricted": false,
-      "last_verified": null
+      "last_verified": "2026-12-17"
     }
   ]
 }
