@@ -156,7 +156,7 @@ Live site: https://chinng1.github.io/anesthesia-grants/ (repo `chinng1/anesthesi
 - **ADA:** the Junior Faculty Development Award is not on ADA's current pages; remove if still absent in spring 2027. Postdoc and Pathway calls usually launch in early February.
 - **AbbVie IIS:** abbvie.com refuses automated requests; check in a browser.
 - **Doris Duke CSDA:** the old URL now lands on a general Medical Research page with no CSDA mention; find the current page or mark the program discontinued.
-- **Pending decision:** `aha-disparities-grant` (old page 404, no current call) and `masimo-foundation` (site gone) are kept as "unknown" by the owner's choice; `aamc-gea-grant` (page 404, GEA listed as inactive) was marked unknown on Dec 17 and awaits the owner's decision; the AHA one is flagged each month because it mentions 2024. Remove if still nothing by spring 2027.
+- **Pending decision:** `aha-disparities-grant` (old page 404, no current call), `masimo-foundation` (site gone) and `aamc-gea-grant` (page 404, GEA listed as inactive; kept Dec 17) are kept as "unknown" by the owner's choice; the AHA one is flagged each month because it mentions 2024. Remove if still nothing by spring 2027.
 - **Unverifiable by tools:** `ags-nidus-pilot` (deliriumnetwork.org shows a Cloudflare human check); confirm in a browser.
 - **Rotation:** 111 grants have no `last_verified`; the report lists 15 per run. Doing 15–20 per month covers everything in under a year.
 
